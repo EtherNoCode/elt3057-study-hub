@@ -1,0 +1,381 @@
+/* E-Book Spread & Formula/Problem Companion */
+.ebook-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.ebook-spread {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(320px, 0.85fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.ebook-spread.mode-book-only {
+  grid-template-columns: minmax(0, 940px);
+  justify-content: center;
+}
+
+.book-sheet {
+  position: relative;
+  background: var(--surface);
+  border: 1px solid var(--bd);
+  border-radius: 18px;
+  padding: 34px 40px 30px;
+  box-shadow: var(--shadow-card);
+}
+
+.sheet-running-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-family: var(--font-ui);
+  font-size: 12.2px;
+  font-weight: 600;
+  color: var(--mut);
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--bd);
+}
+
+.sheet-title {
+  margin: 0 0 14px;
+  font-size: 27.5px;
+  line-height: 1.27;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: var(--fg);
+}
+
+.curiosity-lead {
+  padding: 13px 16px;
+  border-radius: 12px;
+  background: var(--accent-soft);
+  border-left: 3.5px solid var(--accent);
+  font-size: 15.4px;
+  line-height: 1.62;
+  margin-bottom: 18px;
+}
+
+.source-ref-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 16px;
+  font-family: var(--font-ui);
+  font-size: 12px;
+}
+
+.source-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 9px;
+  border-radius: 7px;
+  background: var(--surface-sub);
+  border: 1px solid var(--bd);
+  color: var(--mut);
+  font-weight: 600;
+}
+
+.smart-drawer {
+  border: 1px solid var(--bd-strong);
+  border-radius: 12px;
+  background: var(--surface-sub);
+  margin: 0 0 16px;
+  overflow: hidden;
+}
+
+.smart-drawer summary {
+  cursor: pointer;
+  padding: 11px 15px;
+  font-family: var(--font-ui);
+  font-size: 13.5px;
+  font-weight: 650;
+  color: var(--fg);
+  user-select: none;
+}
+
+.smart-drawer summary:hover {
+  background: var(--surface-hover);
+}
+
+.smart-drawer-body {
+  padding: 13px 16px 15px;
+  border-top: 1px solid var(--bd);
+  background: var(--surface);
+  font-size: 15px;
+  line-height: 1.68;
+}
+
+.book-prose {
+  font-size: 16.7px;
+  line-height: 1.76;
+  color: var(--fg-body);
+}
+
+.book-prose h2 {
+  color: var(--fg);
+  font-size: 21px;
+  margin: 26px 0 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--bd);
+  line-height: 1.35;
+}
+
+.book-prose h3 {
+  color: var(--fg);
+  font-size: 18px;
+  margin: 20px 0 8px;
+  line-height: 1.36;
+}
+
+.book-prose h4 {
+  color: var(--fg);
+  font-size: 16.2px;
+  margin: 16px 0 6px;
+}
+
+.book-prose p { margin: 0 0 13px; }
+.book-prose ul, .book-prose ol { margin: 0 0 14px; padding-left: 22px; }
+.book-prose li { margin-bottom: 6px; }
+
+.book-prose code {
+  font-size: 0.87em;
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: var(--surface-sub);
+  border: 1px solid var(--bd);
+}
+
+.book-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 14px 0;
+  font-size: 14.6px;
+}
+
+.book-prose th, .book-prose td {
+  border: 1px solid var(--bd-strong);
+  padding: 9px 11px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.book-prose th {
+  background: var(--surface-sub);
+  font-family: var(--font-ui);
+  font-size: 12.8px;
+  font-weight: 700;
+}
+
+/* Academic Callout Boxes */
+.thm-box {
+  margin: 16px 0;
+  padding: 14px 18px;
+  border-radius: 13px;
+  background: var(--accent-soft);
+  border: 1px solid var(--bd-strong);
+  border-left: 4px solid var(--accent);
+}
+
+.thm-head {
+  font-family: var(--font-ui);
+  font-size: 12.6px;
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--accent-strong);
+  margin-bottom: 6px;
+}
+
+.proof-box {
+  margin: 16px 0;
+  padding: 14px 18px;
+  border-radius: 13px;
+  background: var(--ink-info-soft);
+  border: 1px solid var(--bd);
+  border-left: 4px solid var(--ink-info);
+}
+
+.proof-head {
+  font-family: var(--font-ui);
+  font-size: 12.6px;
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink-info);
+  margin-bottom: 6px;
+}
+
+.trap-box {
+  margin: 16px 0;
+  padding: 14px 18px;
+  border-radius: 13px;
+  background: var(--ink-err-soft);
+  border: 1px solid var(--bd);
+  border-left: 4px solid var(--ink-err);
+}
+
+.trap-head {
+  font-family: var(--font-ui);
+  font-size: 12.6px;
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink-err);
+  margin-bottom: 6px;
+}
+
+.example-box {
+  margin: 16px 0;
+  padding: 15px 18px;
+  border-radius: 13px;
+  background: var(--ink-ok-soft);
+  border: 1px solid var(--bd);
+  border-left: 4px solid var(--ink-ok);
+}
+
+.example-head {
+  font-family: var(--font-ui);
+  font-size: 12.6px;
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink-ok);
+  margin-bottom: 6px;
+}
+
+.svg-diagram-card {
+  margin: 16px 0;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: var(--surface-sub);
+  border: 1px solid var(--bd-strong);
+  overflow-x: auto;
+}
+
+.svg-diagram-card svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+.svg-caption {
+  margin-top: 8px;
+  text-align: center;
+  font-family: var(--font-ui);
+  font-size: 12.4px;
+  color: var(--mut);
+}
+
+.exam-bridge-card {
+  margin-top: 24px;
+  padding: 16px 18px;
+  border-radius: 14px;
+  background: var(--surface-sub);
+  border: 1px solid var(--bd-strong);
+}
+
+.chip-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.link-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 9px;
+  border: 1px solid var(--bd-strong);
+  background: var(--surface);
+  color: var(--fg);
+  font-family: var(--font-ui);
+  font-size: 12.6px;
+  font-weight: 550;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  text-align: left;
+}
+
+.link-chip:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.sheet-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 28px;
+  padding-top: 16px;
+  border-top: 1px solid var(--bd);
+  font-family: var(--font-ui);
+  font-size: 13px;
+  color: var(--mut);
+}
+
+/* Sticky Companion Column (Formula Summary & Quick Exam Recipe) */
+.companion-col {
+  position: sticky;
+  top: 72px;
+  max-height: calc(100vh - 92px);
+  overflow-y: auto;
+  background: var(--surface);
+  color: var(--fg);
+  border: 1px solid var(--bd-strong);
+  border-radius: 16px;
+  box-shadow: var(--shadow-card);
+}
+
+.companion-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background: var(--surface-sub);
+  border-bottom: 1px solid var(--bd);
+  font-family: var(--font-ui);
+  font-size: 12.8px;
+  font-weight: 700;
+}
+
+.companion-body {
+  padding: 15px 16px 18px;
+  display: grid;
+  gap: 14px;
+  font-size: 14.8px;
+}
+
+.comp-formula-item {
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--surface-sub);
+  border: 1px solid var(--bd);
+}
+
+.comp-formula-label {
+  font-family: var(--font-ui);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent-strong);
+  margin-bottom: 4px;
+}
+
+@media (max-width: 1150px) {
+  .ebook-spread { grid-template-columns: 1fr; }
+  .companion-col { position: static; max-height: none; }
+  .book-sheet { padding: 22px 18px; }
+}
